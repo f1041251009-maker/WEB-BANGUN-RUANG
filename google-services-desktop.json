@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "765225696710",
+    "project_id": "bangun-ruang-sisi-lengkung",
+    "storage_bucket": "bangun-ruang-sisi-lengkung.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765225696710:android:5d0a03a8c1420fb5ffc6c7",
+        "android_client_info": {
+          "package_name": "com.UnityTechnologies.com.unity.template.urpblank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQyqNb-GYlrMGQ4afEqMwxx5_ZqFT7zio"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
